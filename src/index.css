@@ -790,10 +790,22 @@ textarea {
   gap: 1rem;
 }
 
+.login-brand-title {
+  margin: 0;
+  color: #ffffff;
+  font-family: var(--font-heading);
+  font-size: 1.35rem;
+  letter-spacing: 0.03em;
+}
+
 .login-brand-top {
   display: flex;
   align-items: center;
   gap: 0.7rem;
+}
+
+.login-brand-top .brand-wordmark-image {
+  width: 260px;
 }
 
 .login-brand-top .brand-wordmark {
@@ -1010,5 +1022,38 @@ textarea {
 
   .footer {
     text-align: center;
+  }
+}
+
+@media (max-width: 640px) {
+  .login-screen {
+    padding: 0.55rem;
+  }
+
+  .login-brand-panel,
+  .login-card-large {
+    padding: 1rem;
+  }
+
+  .login-brand-title {
+    font-size: 1.05rem;
+  }
+
+  .login-brand-top .brand-wordmark-image {
+    width: 210px;
+  }
+
+  .login-eyebrow {
+    font-size: 0.72rem;
+    letter-spacing: 0.1em;
+  }
+
+  .login-brand-panel h1 {
+    font-size: 1.55rem;
+    line-height: 1.2;
+  }
+
+  .login-card-large h2 {
+    font-size: 1.4rem;
   }
 }

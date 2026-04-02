@@ -38,25 +38,6 @@ export default function LoginPage() {
 
           <p className="login-eyebrow">Private owner-only access</p>
           <h1>Payment tracking, reminders, and history in one place.</h1>
-          <p className="login-copy">
-            Fast access for Zohair to track customer receivables, manufacturer payments,
-            and WhatsApp follow-ups without Excel or notebooks.
-          </p>
-
-          <div className="login-benefits">
-            <div>
-              <strong>Receivables</strong>
-              <span>Keep customer balances visible at a glance</span>
-            </div>
-            <div>
-              <strong>Payables</strong>
-              <span>Track manufacturer dues and confirmations</span>
-            </div>
-            <div>
-              <strong>WhatsApp</strong>
-              <span>Open reminders and payment confirmations instantly</span>
-            </div>
-          </div>
         </aside>
 
         <section className="login-card login-card-large">
