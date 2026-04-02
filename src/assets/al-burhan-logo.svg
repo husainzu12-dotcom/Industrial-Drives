@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 260" role="img" aria-label="AL-BURHAN Industrial Drives logo">
+  <g transform="translate(26,26)">
+    <g fill="none" stroke="#a3202b" stroke-width="10" stroke-linejoin="round">
+      <circle cx="90" cy="90" r="64"/>
+      <circle cx="90" cy="90" r="38"/>
+      <rect x="82" y="0" width="16" height="34" rx="3"/>
+      <rect x="82" y="146" width="16" height="34" rx="3"/>
+      <rect x="0" y="82" width="34" height="16" rx="3"/>
+      <rect x="146" y="82" width="34" height="16" rx="3"/>
+      <rect x="24" y="24" width="24" height="16" rx="3" transform="rotate(-45 36 32)"/>
+      <rect x="132" y="24" width="24" height="16" rx="3" transform="rotate(45 144 32)"/>
+      <rect x="24" y="140" width="24" height="16" rx="3" transform="rotate(45 36 148)"/>
+      <rect x="132" y="140" width="24" height="16" rx="3" transform="rotate(-45 144 148)"/>
+    </g>
+  </g>
+
+  <g fill="#ffffff" font-family="Times New Roman, Georgia, serif" font-weight="700">
+    <text x="240" y="118" font-size="110" letter-spacing="2">AL-BURHAN</text>
+    <text x="240" y="208" font-size="84" letter-spacing="1">INDUSTRIAL DRIVES</text>
+  </g>
+</svg>
