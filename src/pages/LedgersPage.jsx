@@ -45,7 +45,7 @@ export default function LedgersPage() {
       </div>
 
       <div className="table-wrap">
-        <table className="data-table">
+        <table className="data-table mobile-card-table ledgers-table">
           <thead>
             <tr>
               <th>Company</th>
@@ -60,13 +60,13 @@ export default function LedgersPage() {
           <tbody>
             {rows.map((row) => (
               <tr key={row.id}>
-                <td>{row.companyName}</td>
-                <td>{row.type}</td>
-                <td>{row.primaryPoc?.name || '-'}</td>
-                <td>INR {row.pending.toLocaleString('en-IN')}</td>
-                <td>{row.billsCount}</td>
-                <td>{row.overdue ? 'Overdue' : 'Active'}</td>
-                <td>
+                <td data-label="Company">{row.companyName}</td>
+                <td data-label="Type">{row.type}</td>
+                <td data-label="Primary POC">{row.primaryPoc?.name || '-'}</td>
+                <td data-label="Pending">INR {row.pending.toLocaleString('en-IN')}</td>
+                <td data-label="Bills">{row.billsCount}</td>
+                <td data-label="Status">{row.overdue ? 'Overdue' : 'Active'}</td>
+                <td data-label="Action">
                   <Link className="btn btn-small btn-outline" to={`/${row.type}s/${row.id}`}>
                     Open
                   </Link>

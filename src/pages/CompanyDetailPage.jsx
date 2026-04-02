@@ -986,7 +986,7 @@ export default function CompanyDetailPage({ type }) {
       <section className="panel">
         <h3>Bills & Payment History</h3>
         <div className="table-wrap">
-          <table className="data-table bill-history-table">
+          <table className="data-table bill-history-table mobile-card-table">
             <thead>
               <tr>
                 <th>Bill</th>
@@ -1005,7 +1005,7 @@ export default function CompanyDetailPage({ type }) {
             <tbody>
               {(company.bills || []).map((bill) => (
                 <tr key={bill.id}>
-                  <td>
+                  <td data-label="Bill">
                     <input
                       value={bill.billNumber || ''}
                       onChange={(event) => updateBill(bill.id, 'billNumber', event.target.value)}
@@ -1013,7 +1013,7 @@ export default function CompanyDetailPage({ type }) {
                         required
                     />
                   </td>
-                  <td>
+                  <td data-label="Date">
                     <input
                       type="date"
                       value={bill.billDate || ''}
@@ -1021,7 +1021,7 @@ export default function CompanyDetailPage({ type }) {
                         required
                     />
                   </td>
-                  <td>
+                  <td data-label="Due Date">
                     <input
                       type="date"
                       value={bill.dueDate || ''}
@@ -1029,14 +1029,14 @@ export default function CompanyDetailPage({ type }) {
                       required
                     />
                   </td>
-                  <td>
+                  <td data-label="Amount">
                     <input
                       type="number"
                       value={bill.amount || ''}
                       readOnly
                     />
                   </td>
-                  <td>
+                  <td data-label="Product">
                     <div className="stack-sm">
                       {normalizeBillItems(bill.items).map((item) => (
                         <select
@@ -1053,7 +1053,7 @@ export default function CompanyDetailPage({ type }) {
                       ))}
                     </div>
                   </td>
-                  <td>
+                  <td data-label="Qty">
                     <div className="stack-sm">
                       {normalizeBillItems(bill.items).map((item) => (
                         <div key={item.id} className="row-actions">
@@ -1082,7 +1082,7 @@ export default function CompanyDetailPage({ type }) {
                       </button>
                     </div>
                   </td>
-                  <td>
+                  <td data-label="Include GST">
                     <select
                       value={bill.includeGst ?? 'no'}
                       onChange={(event) => updateBill(bill.id, 'includeGst', event.target.value)}
@@ -1091,7 +1091,7 @@ export default function CompanyDetailPage({ type }) {
                       <option value="yes">Yes</option>
                     </select>
                   </td>
-                  <td>
+                  <td data-label="Status">
                     <select
                       value={bill.status}
                       onChange={(event) => updateBill(bill.id, 'status', event.target.value)}
@@ -1102,20 +1102,20 @@ export default function CompanyDetailPage({ type }) {
                     </select>
                     <StatusBadge status={bill.status} />
                   </td>
-                  <td>
+                  <td data-label="Method">
                     <input
                       value={bill.paymentMethod || ''}
                       onChange={(event) => updateBill(bill.id, 'paymentMethod', event.target.value)}
                     />
                   </td>
-                  <td>
+                  <td data-label="Payment Date">
                     <input
                       type="date"
                       value={bill.paymentDate || ''}
                       onChange={(event) => updateBill(bill.id, 'paymentDate', event.target.value)}
                     />
                   </td>
-                  <td>
+                  <td data-label="Actions">
                     <div className="bill-actions">
                       {type === 'customer' ? (
                         <select

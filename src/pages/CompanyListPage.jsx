@@ -295,7 +295,7 @@ export default function CompanyListPage({ type }) {
         </div>
 
         <div className="table-wrap">
-          <table className="data-table">
+          <table className="data-table mobile-card-table company-list-table">
             <thead>
               <tr>
                 <th>Company</th>
@@ -313,14 +313,14 @@ export default function CompanyListPage({ type }) {
 
                 return (
                   <tr key={company.id}>
-                    <td>{company.companyName}</td>
-                    <td>{primaryPoc?.name || '-'}</td>
-                    <td>{primaryPoc?.whatsapp || '-'}</td>
-                    <td>INR {getCompanyPendingAmount(company).toLocaleString('en-IN')}</td>
-                    <td>
+                    <td data-label="Company">{company.companyName}</td>
+                    <td data-label="Primary POC">{primaryPoc?.name || '-'}</td>
+                    <td data-label="WhatsApp">{primaryPoc?.whatsapp || '-'}</td>
+                    <td data-label="Total Pending">INR {getCompanyPendingAmount(company).toLocaleString('en-IN')}</td>
+                    <td data-label="Status">
                       <StatusBadge status={status} />
                     </td>
-                    <td>
+                    <td data-label="Actions">
                       <div className="row-actions">
                         <Link className="btn btn-small btn-outline" to={`/${type}s/${company.id}`}>
                           View Details

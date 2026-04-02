@@ -63,7 +63,7 @@ export default function WhatsAppLogsPage() {
       </div>
 
       <div className="table-wrap">
-        <table className="data-table">
+        <table className="data-table mobile-card-table logs-table">
           <thead>
             <tr>
               <th>Type</th>
@@ -78,13 +78,13 @@ export default function WhatsAppLogsPage() {
           <tbody>
             {logs.map((log) => (
               <tr key={log.id}>
-                <td>{log.type || '-'}</td>
-                <td>{log.companyName || '-'}</td>
-                <td>{log.pocName || '-'}</td>
-                <td>{log.billNumber || '-'}</td>
-                <td>{log.messagePreview || '-'}</td>
-                <td>{log.createdAt?.toDate ? format(log.createdAt.toDate(), 'dd MMM yyyy, hh:mm a') : '-'}</td>
-                <td>
+                <td data-label="Type">{log.type || '-'}</td>
+                <td data-label="Company">{log.companyName || '-'}</td>
+                <td data-label="POC">{log.pocName || '-'}</td>
+                <td data-label="Bill">{log.billNumber || '-'}</td>
+                <td data-label="Message">{log.messagePreview || '-'}</td>
+                <td data-label="Date">{log.createdAt?.toDate ? format(log.createdAt.toDate(), 'dd MMM yyyy, hh:mm a') : '-'}</td>
+                <td data-label="Action">
                   <button
                     type="button"
                     className="btn btn-small btn-ghost"
